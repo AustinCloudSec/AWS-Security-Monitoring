@@ -2,6 +2,7 @@ Welcome to my cybersecurity learning repository!
 
 I'm a Cybersecurity Analyst working toward a career in Cloud Security Engineering. This repository documents my ongoing studies, hands-on labs, and technical projects as I continue developing my skills.
 
+
 **Current Focus**
 
 CompTIA CySA+ certification
@@ -14,6 +15,7 @@ Security Operations
 
 Python Automation
 
+
 **Certifications**
 
 CompTIA Network+
@@ -21,6 +23,7 @@ CompTIA Network+
 CompTIA Security+
 
 AWS Certified Cloud Practitioner
+
 
 **Upcoming Projects**
 
